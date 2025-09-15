@@ -1,0 +1,32 @@
+[
+    {
+        "nombre": "Diego Soler",
+        "telefono": "3003003003",
+        "correo": "test12@gmail.com"
+    },
+    {
+        "nombre": "ang",
+        "telefono": "55555555555",
+        "correo": "ang@gmail.com"
+    },
+    {
+        "nombre": "dd",
+        "telefono": "33333333",
+        "correo": "ffff"
+    },
+    {
+        "nombre": "gg",
+        "telefono": "4344343",
+        "correo": "fdffdutd"
+    },
+    {
+        "nombre": "ff",
+        "telefono": "fff",
+        "correo": "fff"
+    },
+    {
+        "nombre": "fefe",
+        "telefono": "fefe",
+        "correo": "fefe"
+    }
+]
